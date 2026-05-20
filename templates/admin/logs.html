@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Logs | CGD Admin</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body class="admin-page">
+<div class="admin-layout">
+  <aside class="admin-sidebar">
+    <div class="admin-sidebar-header"><div class="admin-logo"><i class="fas fa-gamepad"></i><span>CGD Admin</span></div></div>
+    <nav class="admin-nav">
+      <a href="/admin" class="admin-link"><i class="fas fa-tachometer-alt"></i>Dashboard</a>
+      <a href="/admin/announcements" class="admin-link"><i class="fas fa-bullhorn"></i>Announcements</a>
+      <a href="/admin/faculty" class="admin-link"><i class="fas fa-users"></i>Faculty</a>
+      <a href="/admin/logs" class="admin-link active"><i class="fas fa-list"></i>Chat Logs</a>
+      <a href="/chat" class="admin-link"><i class="fas fa-robot"></i>View Chatbot</a>
+      <a href="/logout" class="admin-link logout-link"><i class="fas fa-sign-out-alt"></i>Logout</a>
+    </nav>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-topbar"><h1 class="admin-page-title"><i class="fas fa-list me-3"></i>Chat Logs</h1></div>
+    <div class="admin-card">
+      <div class="admin-card-header"><i class="fas fa-comments me-2"></i>Recent Conversations (Last 100)</div>
+      <div class="admin-card-body p-0">
+        <div class="table-responsive">
+          <table class="admin-table">
+            <thead><tr><th>User Message</th><th>Intent</th><th>Confidence</th><th>Timestamp</th></tr></thead>
+            <tbody>
+              {% for msg, resp, intent, conf, ts in logs %}
+              <tr>
+                <td class="query-cell">{{ msg }}</td>
+                <td><span class="intent-tag">{{ intent }}</span></td>
+                <td><span class="conf-badge {% if conf and conf > 60 %}conf-high{% elif conf and conf > 30 %}conf-med{% else %}conf-low{% endif %}">{% if conf %}{{ "%.1f"|format(conf*100) }}%{% else %}N/A{% endif %}</span></td>
+                <td class="ts-cell">{{ ts[:16] }}</td>
+              </tr>
+              {% else %}<tr><td colspan="4" class="text-center text-muted py-3">No chat logs yet</td></tr>{% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello", "hi", "hey", "salam", "assalamualaikum", "good morning", "good afternoon",
+        "good evening", "howdy", "whats up", "how are you", "hiya", "yo", "sup"
+      ],
+      "responses": [
+        "Assalam-o-Alaikum! Welcome to CGD Help Desk 🎮 I'm your AI assistant for the Department of Computer Games Development at Air University Islamabad. How can I help you today?",
+        "Hello! Welcome to the CGD Department Assistant 👾 I'm here to help you with courses, faculty, exams, labs, and more. What do you need?",
+        "Hi there! 🕹️ I'm the CGD Virtual Assistant. Ask me anything about the Computer Games Development department!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "later", "allah hafiz", "khuda hafiz", "take care",
+        "thanks bye", "thank you bye", "exit", "quit", "done"
+      ],
+      "responses": [
+        "Allah Hafiz! 👾 Feel free to come back anytime you need help. Good luck with your studies!",
+        "Goodbye! Have a great day and happy gaming! 🎮",
+        "Take care! Remember, the CGD Help Desk is always here for you. 🕹️"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "shukriya", "shukar", "great", "awesome", "perfect",
+        "helpful", "that helped", "got it", "understood", "ok thanks"
+      ],
+      "responses": [
+        "You're most welcome! 😊 Is there anything else I can help you with?",
+        "Happy to help! 🎮 Any other questions about CGD?",
+        "Glad I could assist! Let me know if you need anything else."
+      ]
+    },
+    {
+      "tag": "department_intro",
+      "patterns": [
+        "what is cgd", "tell me about cgd", "cgd kya hai", "department introduction",
+        "about computer games development", "cgd department", "what is computer games development",
+        "department info", "department information", "cgd overview", "about the department"
+      ],
+      "responses": [
+        "🎮 **Department of Computer Games Development (CGD)**\n\nThe CGD Department at Air University Islamabad is one of Pakistan's premier departments dedicated to the art and science of video game development.\n\n✅ **Established:** 2015\n✅ **Degree Program:** BS Computer Games Development (4 years / 8 semesters)\n✅ **Total Credit Hours:** 130\n✅ **Affiliation:** Air University, Islamabad\n\nThe department combines computer science fundamentals with creative game design, covering game programming, 3D modeling, AI for games, and virtual reality. Students graduate as skilled game developers ready for the global games industry! 🚀"
+      ]
+    },
+    {
+      "tag": "hod_info",
+      "patterns": [
+        "who is hod", "hod kaun hain", "head of department", "department head",
+        "hod information", "hod contact", "hod office", "who leads the department",
+        "chairman cgd", "director cgd"
+      ],
+      "responses": [
+        "👨‍💼 **Head of Department - CGD**\n\n**Dr. Muhammad Abuzar Royesh**\n📧 Email: abuzar.royesh@mail.au.edu.pk\n📞 Phone: +92-51-9262705\n🏢 Office: Room 301, CGD Block\n⏰ Office Hours: Mon-Fri, 10:00 AM - 12:00 PM & 2:00 PM - 4:00 PM\n\n**Specializations:**\n• Game Engine Architecture\n• Computer Graphics & Rendering\n• AI in Games\n• Virtual Reality Systems\n\nFor appointments, email the HOD directly or contact the department secretary."
+      ]
+    },
+    {
+      "tag": "faculty_list",
+      "patterns": [
+        "faculty list", "teachers list", "professors list", "faculty members",
+        "who are the teachers", "faculty details", "teaching staff", "asatza kaun hain",
+        "faculty information", "all teachers", "department faculty"
+      ],
+      "responses": [
+        "👨‍🏫 **CGD Faculty Members:**\n\n1. **Dr. Muhammad Abuzar Royesh** - HOD | Game Architecture\n2. **Dr. Sarah Khan** - Assoc. Prof | Computer Graphics\n3. **Mr. Bilal Ahmed** - Asst. Prof | Game Programming\n4. **Ms. Ayesha Malik** - Asst. Prof | UI/UX Design\n5. **Mr. Usman Tariq** - Lecturer | Unity & Unreal Engine\n6. **Ms. Fatima Zahra** - Lecturer | 3D Modeling & Animation\n7. **Mr. Hassan Raza** - Lecturer | AI for Games\n8. **Ms. Sana Perveen** - Lecturer | Game Design Theory\n\n💡 Use the Faculty section in the sidebar for detailed profiles, office hours, and contact info!"
+      ]
+    },
+    {
+      "tag": "faculty_office_timings",
+      "patterns": [
+        "office timing", "teacher timing", "faculty timing", "when can i meet teacher",
+        "office hours", "teacher office hours", "faculty office hours", "kab milein teacher se",
+        "office schedule", "when are teachers available"
+      ],
+      "responses": [
+        "⏰ **Faculty Office Hours (CGD Department):**\n\n| Teacher | Days | Hours |\n|---------|------|-------|\n| Dr. Abuzar Royesh | Mon, Wed, Fri | 10AM-12PM |\n| Dr. Sarah Khan | Tue, Thu | 11AM-1PM |\n| Mr. Bilal Ahmed | Mon-Fri | 2PM-4PM |\n| Ms. Ayesha Malik | Mon, Wed | 3PM-5PM |\n| Mr. Usman Tariq | Tue, Thu, Fri | 10AM-12PM |\n| Ms. Fatima Zahra | Mon-Thu | 1PM-3PM |\n| Mr. Hassan Raza | Wed, Fri | 2PM-4PM |\n| Ms. Sana Perveen | Mon, Tue, Thu | 9AM-11AM |\n\n📌 Office timings may change - always confirm via email before visiting!"
+      ]
+    },
+    {
+      "tag": "semester_courses",
+      "patterns": [
+        "semester courses", "what courses", "course list", "subjects list",
+        "courses offered", "curriculum", "syllabus", "kya padhna hai", "courses this semester",
+        "what subjects", "course outline", "all courses", "program courses"
+      ],
+      "responses": [
+        "📚 **BS CGD Curriculum Overview:**\n\n**Semester 1:** Programming Fundamentals, Calculus, Physics for Games, English Composition, Islamic Studies\n\n**Semester 2:** OOP, Linear Algebra, Digital Logic Design, Game Design Fundamentals, Pakistan Studies\n\n**Semester 3:** Data Structures, Discrete Math, Computer Graphics I, Game Mechanics, Database Systems\n\n**Semester 4:** Algorithms, Computer Graphics II, Game Engine Architecture, 3D Modeling I, HCI\n\n**Semester 5:** AI for Games, Shader Programming, Mobile Game Dev, Game Audio, Software Engineering\n\n**Semester 6:** Advanced AI, VR/AR Development, Multiplayer Systems, Game Analytics, Elective I\n\n**Semester 7:** FYP I, Game Studio, Advanced Unreal/Unity, Elective II, Internship\n\n**Semester 8:** FYP II, Game Publishing, Portfolio Development, Elective III\n\n💡 Ask about a specific semester for detailed info!"
+      ]
+    },
+    {
+      "tag": "timetable",
+      "patterns": [
+        "timetable", "class schedule", "lecture schedule", "time table", "class timings",
+        "when are classes", "class time", "schedule", "lecture time", "class kab hai",
+        "timetable semester", "weekly schedule"
+      ],
+      "responses": [
+        "📅 **Current Semester Timetable (Fall 2024):**\n\n**Monday:**\n• 8:00-9:30 AM - AI for Games (Lab-1)\n• 9:30-11:00 AM - Computer Graphics (Room-204)\n• 11:00-12:30 PM - Game Engine Architecture (Room-301)\n\n**Tuesday:**\n• 8:00-9:30 AM - VR/AR Development (Lab-2)\n• 9:30-11:00 AM - Shader Programming (Room-205)\n• 2:00-3:30 PM - Algorithms (Room-102)\n\n**Wednesday:**\n• 8:00-9:30 AM - AI for Games (Theory, Room-204)\n• 11:00-12:30 PM - Game Design Theory (Room-301)\n\n**Thursday:**\n• 8:00-9:30 AM - Mobile Game Dev (Lab-3)\n• 9:30-11:00 AM - Software Engineering (Room-102)\n\n**Friday:**\n• 8:00-9:30 AM - Game Audio (Room-203)\n• 9:30-11:00 AM - FYP Meeting (Room-HOD)\n\n📌 Note: Timetable subject to change. Check official portal for updates!"
+      ]
+    },
+    {
+      "tag": "midterm_exams",
+      "patterns": [
+        "midterm", "mid exams", "mids kab hain", "mid exam schedule", "when are mids",
+        "midterm schedule", "midterm date", "mid kab honge", "when is midterm",
+        "exam schedule mid", "mid term", "mid exams date"
+      ],
+      "responses": [
+        "📝 **Midterm Exam Schedule - Fall 2024:**\n\n🗓️ **Midterm Week: November 4-8, 2024**\n\n| Date | Subject | Time | Room |\n|------|---------|------|------|\n| Nov 4 (Mon) | AI for Games | 9:00-11:00 AM | Exam Hall A |\n| Nov 4 (Mon) | Game Design Theory | 2:00-4:00 PM | Room 204 |\n| Nov 5 (Tue) | Computer Graphics | 9:00-11:00 AM | Exam Hall A |\n| Nov 6 (Wed) | Shader Programming | 9:00-11:00 AM | Exam Hall B |\n| Nov 7 (Thu) | Algorithms | 9:00-11:00 AM | Exam Hall A |\n| Nov 8 (Fri) | VR/AR Development | 2:00-4:00 PM | Exam Hall B |\n\n⚠️ **Important Rules:**\n• Bring student ID card\n• No electronic devices except calculator\n• Arrive 15 minutes early\n• Syllabus: First 6 weeks of material"
+      ]
+    },
+    {
+      "tag": "final_exams",
+      "patterns": [
+        "final exam", "finals", "final exams kab hain", "final schedule", "finals date",
+        "when are finals", "final term", "final paper", "finals week", "final exam schedule"
+      ],
+      "responses": [
+        "📋 **Final Exam Schedule - Fall 2024:**\n\n🗓️ **Finals Week: January 6-17, 2025**\n\n| Date | Subject | Time | Room |\n|------|---------|------|------|\n| Jan 6 (Mon) | AI for Games | 9:00-12:00 PM | Exam Hall A |\n| Jan 7 (Tue) | Computer Graphics | 9:00-12:00 PM | Exam Hall B |\n| Jan 8 (Wed) | Shader Programming | 2:00-5:00 PM | Exam Hall A |\n| Jan 9 (Thu) | Game Engine Arch | 9:00-12:00 PM | Exam Hall B |\n| Jan 10 (Fri) | VR/AR Development | 9:00-12:00 PM | Exam Hall A |\n| Jan 13 (Mon) | Algorithms | 9:00-12:00 PM | Exam Hall B |\n| Jan 14 (Tue) | Game Design Theory | 2:00-5:00 PM | Exam Hall A |\n\n⚠️ Comprehensive exam - covers entire semester content\n📌 Datesheets are announced officially 3 weeks before finals!"
+      ]
+    },
+    {
+      "tag": "fee_structure",
+      "patterns": [
+        "fee", "fees", "fee structure", "how much fee", "tuition fee", "semester fee",
+        "fee details", "fee deadline", "fee submission", "fee kab jama karni hai",
+        "financial info", "cost of program", "fee payment"
+      ],
+      "responses": [
+        "💰 **CGD Fee Structure (2024-25):**\n\n**Per Semester Breakdown:**\n• Tuition Fee: PKR 95,000\n• Registration Fee: PKR 3,000\n• Lab Fee: PKR 8,000\n• Library Fee: PKR 2,000\n• Student Activity Fee: PKR 1,500\n• **Total Per Semester: ~PKR 109,500**\n\n📅 **Fee Payment Deadlines:**\n• Fall 2024 Registration: Sep 1-15, 2024\n• Late Payment (with fine): Sep 16-30, 2024\n• Fine Amount: PKR 500/day\n\n🏦 **Payment Methods:**\n• Bank Transfer (HBL/UBL)\n• Online via Air University Portal\n• In-person at Accounts Office (Room 105)\n\n⚠️ Fee not paid by deadline may result in course deregistration!"
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "admission", "how to apply", "admission process", "how to get admission",
+        "admission criteria", "apply for cgd", "entry test", "merit list",
+        "admission requirements", "eligibility", "admission kaise hogi", "join cgd"
+      ],
+      "responses": [
+        "🎓 **Admission to BS CGD at Air University:**\n\n**Eligibility Criteria:**\n• FSc (Pre-Engineering/ICS) with min 50%\n• OR A-Levels equivalent\n• Age: Max 22 years\n\n**Admission Process:**\n1️⃣ Apply online at www.au.edu.pk\n2️⃣ Upload required documents\n3️⃣ Appear in Air University Entrance Test (AUST)\n4️⃣ Aptitude Test / Interview (if shortlisted)\n5️⃣ Merit List announcement\n6️⃣ Fee submission and enrollment\n\n**Required Documents:**\n• Matric & FSc certificates + DMC\n• CNIC / B-Form copy\n• 4 passport photos\n• Domicile certificate\n\n📅 **Admission Schedule:**\n• Application Portal Opens: July 2025\n• Last Date to Apply: August 15, 2025\n• Entrance Test: August 25, 2025\n• Merit List: September 1, 2025\n\n📞 Admissions Office: +92-51-9262700"
+      ]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": [
+        "scholarship", "financial aid", "scholarship information", "need based scholarship",
+        "merit scholarship", "scholarship kaise milti hai", "scholarship apply",
+        "fee waiver", "financial assistance", "scholarship criteria"
+      ],
+      "responses": [
+        "🏆 **Scholarship Opportunities at Air University:**\n\n**1. Merit Scholarship:**\n• Top 5% of class → 100% fee waiver\n• Top 10% → 50% fee waiver\n• CGPA must be ≥ 3.5\n\n**2. Need-Based Scholarship:**\n• Income certificate required\n• Family income < PKR 50,000/month\n• Up to 75% fee reduction\n• Apply each semester\n\n**3. HEC Need-Based Scholarship:**\n• Government funded\n• Apply via HEC portal\n• CGD students eligible\n\n**4. Sports/Arts Scholarship:**\n• For exceptional sports or arts achievements\n• 25-50% fee concession\n\n**5. Siblings Discount:**\n• 10% discount if sibling enrolled in AU\n\n📋 **How to Apply:**\n• Visit Student Affairs Office (Room 108)\n• Submit application + required docs before semester start\n• Deadline: 1st week of each semester\n\n📧 scholarships@mail.au.edu.pk"
+      ]
+    },
+    {
+      "tag": "labs",
+      "patterns": [
+        "lab", "labs", "game lab", "computer lab", "lab information", "lab timing",
+        "lab schedule", "lab facilities", "game development lab", "lab access",
+        "lab kahan hai", "lab hours", "which lab", "lab equipment"
+      ],
+      "responses": [
+        "🖥️ **CGD Department Labs:**\n\n**Lab 1 - Game Development Studio**\n📍 Location: CGD Block, Ground Floor\n💻 Equipment: 30 Gaming PCs, RTX 4080 GPUs, VR Headsets (Oculus Quest 2)\n🕐 Timing: Mon-Sat, 8:00 AM - 8:00 PM\n🎮 Software: Unity, Unreal Engine 5, Blender, Maya, Adobe Suite\n\n**Lab 2 - Graphics & Animation Lab**\n📍 Location: CGD Block, 1st Floor\n💻 Equipment: 25 High-end Workstations, Wacom Drawing Tablets\n🕐 Timing: Mon-Fri, 8:00 AM - 6:00 PM\n🎮 Software: Blender, Maya, ZBrush, Substance Painter\n\n**Lab 3 - VR/AR Innovation Lab**\n📍 Location: CGD Block, 2nd Floor\n💻 Equipment: Meta Quest 3, HTC Vive Pro, Motion Capture Studio\n🕐 Timing: Mon-Fri, 9:00 AM - 5:00 PM (Booking required)\n\n**Lab 4 - Mobile & Web Games Lab**\n📍 Location: Main Block, Room 215\n💻 Equipment: 20 PCs + iOS/Android Devices\n🕐 Timing: Mon-Thu, 2:00 PM - 6:00 PM\n\n📌 Book labs via the student portal or visit Lab Admin Office!"
+      ]
+    },
+    {
+      "tag": "gpa_cgpa",
+      "patterns": [
+        "gpa", "cgpa", "how is gpa calculated", "gpa calculation", "grade points",
+        "grading system", "gpa kaise calculate hota hai", "what is cgpa", "grades",
+        "grading policy", "marking system", "how grades work", "semester gpa"
+      ],
+      "responses": [
+        "📊 **GPA & CGPA System at Air University:**\n\n**Grading Scale:**\n| Grade | Marks | Grade Points |\n|-------|-------|-------------|\n| A+ | 95-100 | 4.0 |\n| A | 90-94 | 4.0 |\n| A- | 85-89 | 3.7 |\n| B+ | 80-84 | 3.3 |\n| B | 75-79 | 3.0 |\n| B- | 70-74 | 2.7 |\n| C+ | 65-69 | 2.3 |\n| C | 60-64 | 2.0 |\n| C- | 55-59 | 1.7 |\n| D | 50-54 | 1.0 |\n| F | <50 | 0.0 |\n\n**GPA Formula:**\nGPA = Σ(Credit Hours × Grade Points) / Total Credit Hours\n\n**Minimum Requirements:**\n• Passing GPA per semester: 2.0\n• Graduation CGPA: ≥ 2.0\n• For scholarship: ≥ 3.5\n\n💡 Use the GPA calculator on the student portal!"
+      ]
+    },
+    {
+      "tag": "attendance",
+      "patterns": [
+        "attendance", "attendance policy", "minimum attendance", "attendance rule",
+        "how much attendance required", "attendance kya hai", "absent", "leave attendance",
+        "attendance percentage", "attendance requirement"
+      ],
+      "responses": [
+        "📋 **Attendance Policy - CGD Department:**\n\n**Minimum Attendance Required: 75%**\n\n**Consequences:**\n• Below 75% → Cannot appear in final exam (DT - Detained)\n• Below 60% → Automatic F grade in the course\n• Consistent absence → Academic probation\n\n**Types of Attendance:**\n• Regular Classes: Must attend 75%\n• Lab Sessions: Must attend 80%\n• Quiz/Presentations: Cannot be made up if absent\n\n**Medical Leave:**\n• Submit medical certificate within 3 days\n• Maximum 3 weeks medical leave per semester\n• HOD approval required\n\n**Official Leave:**\n• University events: Attendance marked present\n• Sports representation: Prior approval from HOD\n\n**How to Check Attendance:**\n📱 Login to Student Portal → My Courses → Attendance\n📧 Or email your class coordinator\n\n⚠️ Attendance is updated weekly - check regularly!"
+      ]
+    },
+    {
+      "tag": "fyp",
+      "patterns": [
+        "fyp", "final year project", "fyp guidelines", "fyp ideas", "fyp registration",
+        "how to do fyp", "fyp supervisor", "project ideas", "fyp proposal",
+        "graduation project", "capstone project", "fyp kya hai"
+      ],
+      "responses": [
+        "🎓 **Final Year Project (FYP) - CGD Guidelines:**\n\n**Structure:**\n• FYP spans 2 semesters (Semester 7 & 8)\n• FYP I: Proposal + Documentation + Prototype\n• FYP II: Complete Game + Defense\n\n**Requirements:**\n• Group: 2-4 students\n• Must involve original game development\n• AI, Multiplayer, or VR preferred\n• Weekly supervisor meetings mandatory\n\n**Timeline:**\n• Supervisor Selection: Week 1-2 of Semester 7\n• Proposal Submission: Week 4\n• Proposal Defense: Week 6\n• Mid Evaluation: Week 9\n• FYP I Defense: End of Semester 7\n• Final Defense: Week 14 of Semester 8\n\n**Grading:**\n• Documentation: 30%\n• Supervisor Evaluation: 30%\n• Final Defense: 40%\n\n**FYP Ideas for CGD:**\n🎮 AI-Powered NPC Behavior System\n🎮 Multiplayer Battle Royale Game\n🎮 VR Surgical Training Simulator\n🎮 Urdu Language Game for Kids\n🎮 Procedural World Generation Engine\n\n📧 FYP Committee: fyp.cgd@mail.au.edu.pk"
+      ]
+    },
+    {
+      "tag": "internship",
+      "patterns": [
+        "internship", "internship opportunities", "where to intern", "summer internship",
+        "internship in game development", "internship kahan milegi", "job training",
+        "industrial training", "work experience", "internship apply"
+      ],
+      "responses": [
+        "💼 **Internship Opportunities for CGD Students:**\n\n**University Facilitated Internships:**\n• Semester 7 - Mandatory 6-8 week internship\n• CGPA ≥ 2.5 required\n• Industry partner companies provide positions\n\n**Partner Companies (Game Dev):**\n🏢 Mindstorm Studios (Lahore)\n🏢 Pixel Art (Islamabad)\n🏢 Caramel Tech (Karachi)\n🏢 Frag Games (Islamabad)\n🏢 Game District (Lahore)\n🏢 Tintash (Lahore)\n\n**International Platforms:**\n• Unity Technologies Student Program\n• Epic Games MegaGrant\n• Google Summer of Code\n• Microsoft Learn Student Ambassadors\n\n**Application Process:**\n1️⃣ Check CGD Notice Board / Portal for openings\n2️⃣ Visit Career Services Office (Room 110)\n3️⃣ Prepare CV + Portfolio\n4️⃣ Apply directly or via department referral\n\n**Resources:**\n• LinkedIn (search Pakistani game studios)\n• Rozee.pk, Indeed.pk\n• CGD Department Notice Board\n\n📧 careers.cgd@mail.au.edu.pk"
+      ]
+    },
+    {
+      "tag": "events",
+      "patterns": [
+        "events", "upcoming events", "department events", "game jam", "competition",
+        "workshop", "seminar", "gaming event", "cgd events", "what events",
+        "event schedule", "events kab hain", "university events"
+      ],
+      "responses": [
+        "🎉 **Upcoming CGD Events & Activities:**\n\n**November 2024:**\n🎮 **CGD Game Jam 2024** - Nov 15-17\n   48-hour game development competition | Prize: PKR 50,000\n\n🧠 **AI in Games Workshop** - Nov 22\n   By Mr. Hassan Raza | Registration required | Free\n\n**December 2024:**\n🏆 **Inter-University Gaming Championship** - Dec 5-6\n   Esports + Indie Game Showcase | Air University Campus\n\n📱 **Unity Workshop for Beginners** - Dec 12\n   Hands-on session | All students welcome\n\n**January 2025:**\n🎓 **FYP Showcase 2025** - Jan 20\n   Final Year Project Exhibition | Open to all\n\n🌍 **Guest Lecture: AAA Game Development** - Jan 28\n   By industry professional from Ubisoft\n\n**Annual Events:**\n• CGD Game Festival (Every April)\n• Annual Sports Tournament\n• Tech Talks Series\n\n📱 Follow CGD on social media for updates!\n📋 Register via: portal.au.edu.pk"
+      ]
+    },
+    {
+      "tag": "student_societies",
+      "patterns": [
+        "student society", "clubs", "societies", "cgd club", "gaming club",
+        "join club", "student activities", "extra curricular", "student organizations",
+        "society membership"
+      ],
+      "responses": [
+        "🏛️ **Student Societies & Clubs at CGD:**\n\n**1. CGD Gaming Society**\n🎮 Activities: Game jams, tournaments, game reviews\n👤 President: Ali Hassan (BS CGD 7th Sem)\n📧 gaming.society@au.edu.pk\n\n**2. AI & Innovation Club**\n🤖 Activities: AI projects, hackathons, coding challenges\n📧 aiclub@au.edu.pk\n\n**3. Game Art & Design Club**\n🎨 Activities: Art contests, 3D modeling workshops, portfolio building\n📧 artclub.cgd@au.edu.pk\n\n**4. Esports Team**\n🏆 Activities: Competitive gaming, inter-university tournaments\n📧 esports@au.edu.pk\n\n**5. Virtual Reality Research Group**\n🥽 Activities: VR/AR research projects, demos\n📧 vrgroup@au.edu.pk\n\n**Benefits of Joining:**\n✅ Networking with industry professionals\n✅ Skill development workshops\n✅ Certificate on completion\n✅ Portfolio enhancement\n✅ Co-curricular credit hours\n\n📅 Membership drives: Start of each semester"
+      ]
+    },
+    {
+      "tag": "contact_info",
+      "patterns": [
+        "contact", "contact information", "how to contact", "phone number", "email",
+        "address", "department contact", "reach cgd", "contact details",
+        "university address", "helpline", "contact number"
+      ],
+      "responses": [
+        "📞 **Contact Information - CGD Department:**\n\n**Department Office:**\n📍 Air University, E-9, Islamabad, Pakistan\n📞 +92-51-9262705\n📧 cgd@mail.au.edu.pk\n🌐 www.au.edu.pk/cgd\n\n**Key Contacts:**\n| Office | Person | Contact |\n|--------|--------|--------|\n| HOD | Dr. Abuzar Royesh | +92-51-9262705 |\n| Dept Secretary | Ms. Amna Ali | +92-51-9262706 |\n| Lab Admin | Mr. Kamran | +92-51-9262720 |\n| Exam Office | Mr. Zubair | +92-51-9262710 |\n| Admissions | --- | +92-51-9262700 |\n| Accounts | --- | +92-51-9262715 |\n\n**Office Hours:**\n🕐 Monday - Friday: 9:00 AM - 4:00 PM\n🕐 Saturday: 9:00 AM - 1:00 PM (Admin only)\n\n**Social Media:**\n📘 Facebook: CGD Air University\n📸 Instagram: @cgd_au\n💼 LinkedIn: CGD Department AU"
+      ]
+    },
+    {
+      "tag": "recommend_game_engine",
+      "patterns": [
+        "which game engine", "unity or unreal", "best game engine", "recommend engine",
+        "game engine recommendation", "should i use unity", "unreal engine good",
+        "godot engine", "game engine for beginners", "which engine to learn"
+      ],
+      "responses": [
+        "🎮 **Game Engine Recommendations:**\n\n**1. Unity (Recommended for Beginners)**\n⭐⭐⭐⭐⭐\n✅ Best for mobile & indie games\n✅ Huge community & free assets\n✅ C# programming language\n✅ Used in: CGD Labs (Primary Engine)\n💡 *Best for: 2D games, mobile, VR, AR*\n\n**2. Unreal Engine 5 (Advanced)**\n⭐⭐⭐⭐⭐\n✅ AAA quality graphics\n✅ Blueprint visual scripting + C++\n✅ Nanite & Lumen technology\n💡 *Best for: 3D games, PC/Console, Cinematic*\n\n**3. Godot (Free & Open Source)**\n⭐⭐⭐⭐\n✅ 100% free, no royalties\n✅ GDScript (Python-like)\n✅ Lightweight & fast\n💡 *Best for: 2D games, indie developers*\n\n**4. GameMaker Studio 2**\n⭐⭐⭐\n✅ Easy for 2D games\n✅ Used for: Undertale, Hotline Miami\n💡 *Best for: 2D platformers, RPGs*\n\n**CGD Recommendation:**\n🥇 Start with **Unity** (Semester 3-4)\n🥈 Learn **Unreal Engine 5** (Semester 5-6)\n🥉 Explore **Godot** for personal projects"
+      ]
+    },
+    {
+      "tag": "programming_languages",
+      "patterns": [
+        "programming language", "which language for game dev", "c++ or c#", "python for games",
+        "best language game development", "coding language", "language recommendation",
+        "what language to learn", "programming for games"
+      ],
+      "responses": [
+        "💻 **Programming Languages for Game Development:**\n\n**Top Picks:**\n\n🥇 **C# (Primary - Unity)**\n• Used in Unity Engine\n• Object-oriented, beginner friendly\n• Great job market in Pakistan\n• Taught from Semester 3 in CGD\n\n🥈 **C++ (Advanced - Unreal Engine)**\n• Industry standard for AAA games\n• High performance\n• Used in Unreal Engine\n• Taught in Semester 5+\n\n🥉 **Python (AI & Tools)**\n• Used for game AI, bots, automation\n• Machine learning for games\n• Quick prototyping\n\n**Also Useful:**\n• **GDScript** - For Godot Engine\n• **Lua** - For Roblox, some game scripting\n• **JavaScript** - For web-based games (Phaser.js)\n• **HLSL/GLSL** - Shader programming\n\n**CGD Curriculum Path:**\n• Semester 1: C++ basics\n• Semester 2-3: C# + OOP\n• Semester 4: C++ advanced + HLSL\n• Semester 5+: All languages as needed\n\n💡 Focus on C# first, then C++!"
+      ]
+    },
+    {
+      "tag": "online_resources",
+      "patterns": [
+        "online resources", "learning resources", "tutorials", "where to learn",
+        "youtube channels", "online courses", "free resources", "study material",
+        "game dev resources", "best websites", "learning game development"
+      ],
+      "responses": [
+        "📚 **Best Online Resources for CGD Students:**\n\n**Free Platforms:**\n🎓 **Unity Learn** - learn.unity.com (Official Unity tutorials)\n🎓 **Unreal Online Learning** - dev.epicgames.com/learning\n🎓 **GDC Vault** - Free game dev talks from industry\n🎓 **Godot Docs** - docs.godotengine.org\n🎓 **Khan Academy** - Computer Science basics\n\n**YouTube Channels:**\n📺 Brackeys (Unity)\n📺 Unreal Sensei (Unreal)\n📺 GDQuest (Godot)\n📺 The Cherno (C++)\n📺 Sebastian Lague (Algorithms & Games)\n📺 Game Maker's Toolkit (Game Design)\n\n**Paid (Worth It):**\n💰 Udemy - Game Dev courses (PKR 500-2000 on sale)\n💰 Coursera - Unity/Unreal specializations\n💰 LinkedIn Learning (free with .edu email!)\n\n**Free Assets:**\n🎨 itch.io - Free game assets\n🎨 OpenGameArt.org\n🎨 Kenney.nl - Free game assets\n🎨 Sketchfab - 3D models\n\n**Reading:**\n📖 'The Art of Game Design' by Jesse Schell\n📖 'Game Programming Patterns' (free online)\n📖 'Unity in Action' by Joe Hocking\n\n💡 CGD Library has physical copies of most textbooks!"
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library", "library timing", "library books", "book issue", "library access",
+        "study room", "library facilities", "library hours", "kitab", "reading room"
+      ],
+      "responses": [
+        "📚 **Air University Central Library:**\n\n**Location:** Main Academic Block, Ground Floor\n\n**Timings:**\n🕐 Monday-Friday: 8:00 AM - 8:00 PM\n🕐 Saturday: 9:00 AM - 5:00 PM\n🕐 Sunday: Closed (Open during finals)\n\n**CGD-Specific Resources:**\n• 500+ game development books\n• 200+ computer graphics titles\n• IEEE/ACM Digital Library Access\n• Game Developer Magazine archive\n• Unity & Unreal Engine manuals\n\n**Services:**\n✅ Book borrowing (3 books, 2 weeks)\n✅ Digital library access (on-campus + remote)\n✅ Printing & photocopying\n✅ Study rooms (bookable)\n✅ Group project rooms\n✅ High-speed WiFi\n\n**Online Access:**\n🌐 library.au.edu.pk\n📧 library@mail.au.edu.pk\n📞 +92-51-9262750\n\n💡 Use your student ID to access IEEE Xplore and ACM Digital Library from home!"
+      ]
+    },
+    {
+      "tag": "career_counseling",
+      "patterns": [
+        "career", "career counseling", "job after degree", "career advice",
+        "game development jobs", "career guidance", "career options", "job market",
+        "career counselor", "after graduation", "job prospects"
+      ],
+      "responses": [
+        "💼 **Career Pathways for CGD Graduates:**\n\n**Popular Career Paths:**\n\n🎮 **Game Developer/Programmer**\n• Unity/Unreal Developer\n• Gameplay Programmer\n• Tools Developer\n• Average Salary: USD 50,000-120,000/year\n\n🎨 **Game Artist/Designer**\n• 3D Modeler, Texture Artist\n• Game Designer, Level Designer\n• UI/UX Designer for Games\n\n🤖 **AI/Technical Roles**\n• AI Programmer for Games\n• Graphics Programmer (HLSL/GLSL)\n• Physics Programmer\n\n🏢 **Other Options:**\n• VR/AR Developer\n• Game Producer/Project Manager\n• QA Game Tester\n• Indie Game Developer\n• Game Educator/Trainer\n\n**Career Services at AU:**\n📍 Career Development Center (Room 110, Admin Block)\n⏰ Mon-Fri: 10:00 AM - 3:00 PM\n📧 cdc@mail.au.edu.pk\n\n**Services Offered:**\n✅ CV/Resume building workshops\n✅ Mock interviews\n✅ Industry connections\n✅ Job fair (every semester)\n✅ LinkedIn profile optimization"
+      ]
+    },
+    {
+      "tag": "degree_requirements",
+      "patterns": [
+        "degree requirements", "graduation requirements", "how to graduate", "degree completion",
+        "credit hours required", "total courses", "what do i need to graduate",
+        "degree criteria", "graduation criteria"
+      ],
+      "responses": [
+        "🎓 **BS CGD Degree Requirements:**\n\n**Total Credit Hours: 130**\n\n**Breakdown:**\n| Category | Credits |\n|----------|--------|\n| Core CS Courses | 45 |\n| Game Development Courses | 40 |\n| Mathematics & Sciences | 18 |\n| General Education (Urdu/English/Pak Studies) | 9 |\n| Elective Courses | 9 |\n| FYP I & II | 6 |\n| Internship | 3 |\n\n**Additional Requirements:**\n✅ Minimum CGPA: 2.0\n✅ Attendance: 75% per course\n✅ No outstanding dues\n✅ Complete FYP defense successfully\n✅ Complete mandatory internship\n✅ No pending academic probation issues\n\n**Electives (Choose 3):**\n• Advanced Game AI\n• Augmented Reality Dev\n• Multiplayer Game Systems\n• Game Analytics & Monetization\n• Digital Art & Concept Design\n• Esports Management\n\n📅 **Average Completion Time:** 4 years (8 semesters)\n📋 Degree audit available at Registrar's Office"
+      ]
+    },
+    {
+      "tag": "leave_application",
+      "patterns": [
+        "leave", "leave application", "how to apply leave", "sick leave", "medical leave",
+        "leave procedure", "absence", "how to inform about absence", "leave form"
+      ],
+      "responses": [
+        "📝 **Leave Application Procedure - CGD:**\n\n**Types of Leave:**\n\n1. **Medical Leave**\n• Submit medical certificate from registered doctor\n• Apply within 3 working days of absence\n• Max: 21 days per semester\n• Form: Available from Dept. Secretary or portal\n\n2. **Emergency Leave**\n• Email class coordinator immediately\n• Submit leave form within 2 days\n• Attach supporting document\n\n3. **Pre-planned Leave**\n• Apply at least 3 days in advance\n• HOD approval required for >3 days\n\n**Process:**\n1️⃣ Download Leave Form from portal.au.edu.pk\n2️⃣ Fill and attach supporting documents\n3️⃣ Submit to Class Coordinator\n4️⃣ CC your course teacher via email\n5️⃣ HOD approval if > 3 days\n\n**Important Notes:**\n⚠️ Leave does NOT guarantee makeup for missed quizzes\n⚠️ Attendance still counted even on approved leave\n⚠️ Exceeding 25% absences = DT regardless\n\n📧 Always email your teacher when absent!"
+      ]
+    },
+    {
+      "tag": "ai_game_dev_resources",
+      "patterns": [
+        "ai resources", "artificial intelligence games", "machine learning games",
+        "ai game development", "learn ai for games", "game ai", "ai in game dev",
+        "neural network games", "pathfinding", "behavior trees"
+      ],
+      "responses": [
+        "🤖 **AI & Game Development Resources:**\n\n**AI Techniques in Games:**\n• **Pathfinding:** A* Algorithm, NavMesh\n• **Behavior Trees:** NPC decision making\n• **Finite State Machines:** Simple AI logic\n• **Neural Networks:** Adaptive NPCs\n• **Procedural Generation:** AI-generated levels\n• **Reinforcement Learning:** Self-learning game agents\n\n**Tools & Libraries:**\n🛠️ **Unity ML-Agents** - Train AI agents in Unity\n🛠️ **Behavior Designer** - Visual behavior trees\n🛠️ **OpenAI Gym** - RL environments\n🛠️ **TensorFlow/PyTorch** - Neural nets\n\n**Great Projects to Build:**\n🎮 Smart Chess AI (Minimax + Alpha-Beta)\n🎮 Self-driving car in racing game\n🎮 Adaptive difficulty system\n🎮 Procedural dungeon generator\n🎮 NPCs that learn player behavior\n\n**Learning Resources:**\n📚 'AI for Games' by Ian Millington\n🎓 Unity ML-Agents Toolkit documentation\n📺 Two Minute Papers (YouTube)\n🌐 GameAIPro.com (Free book chapters)\n\n**CGD Course:** AI for Games (Semester 5) covers all these topics!"
+      ]
+    },
+    {
+      "tag": "workshop",
+      "patterns": [
+        "workshop", "workshops", "training session", "skill workshop", "coding workshop",
+        "game dev workshop", "upcoming workshop", "workshop schedule", "workshop registration"
+      ],
+      "responses": [
+        "🔧 **Upcoming Workshops - CGD Department:**\n\n**November 2024:**\n🎮 **Unity for Complete Beginners**\nDate: Nov 10, 2024 | 10AM-4PM\nFacilitator: Mr. Usman Tariq\nVenue: Lab 1 | Free | Limited seats (30)\n\n🤖 **Introduction to AI in Games**\nDate: Nov 22, 2024 | 9AM-1PM\nFacilitator: Mr. Hassan Raza\nVenue: Room 204 | Free\n\n**December 2024:**\n🎨 **3D Character Modeling in Blender**\nDate: Dec 8, 2024 | 10AM-5PM\nFacilitator: Ms. Fatima Zahra\nVenue: Lab 2 | Free\n\n🥽 **VR App Development with Oculus**\nDate: Dec 19, 2024 | 10AM-3PM\nFacilitator: External Expert\nVenue: Lab 3 | Registration Required\n\n**Registration:**\n📱 Via Student Portal\n📋 CGD Notice Board\n📧 workshops.cgd@mail.au.edu.pk\n\n💡 Workshop attendance counts toward co-curricular record!"
+      ]
+    },
+    {
+      "tag": "gaming_competitions",
+      "patterns": [
+        "gaming competition", "esports", "game tournament", "gaming tournament",
+        "compete", "gaming event", "esports team", "competitive gaming",
+        "inter university gaming", "game contest"
+      ],
+      "responses": [
+        "🏆 **Gaming Competitions & Esports at AU:**\n\n**Current Season Events:**\n\n🎮 **CGD Internal Gaming League** (Ongoing)\n• Games: Valorant, FIFA 25, Chess\n• Open to all CGD students\n• Weekly matches, Friday evenings\n• Prizes each week!\n\n🏅 **Inter-University Esports Championship**\nDate: December 5-6, 2024\nGames: Valorant, PUBG, Street Fighter 6\nPrize Pool: PKR 100,000\nTeam Size: 5 players\nRegistration: portal.au.edu.pk/esports\n\n🎯 **CGD Game Jam 2024**\nDate: November 15-17, 2024\n48-hour game creation challenge\nTheme announced at start\nPrize: PKR 50,000 + internship offers\n\n**National Competitions:**\n• NasiCon Gaming (NUCES Islamabad)\n• SOFTEC (NUCES Lahore)\n• FAST Computing Week\n• COMSATS Game Fest\n\n**AU Esports Team:**\n🏢 For tryouts: esports@au.edu.pk\n📅 Tryouts: Start of each semester\n\n💡 Participate to build your portfolio!"
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help", "what can you do", "what can you help with", "features", "commands",
+        "menu", "options", "what do you know", "how can you help", "capabilities"
+      ],
+      "responses": [
+        "🤖 **CGD Help Desk - What I Can Help With:**\n\n📚 **Academic Info:**\n• Course outlines & curriculum\n• Timetables & class schedules\n• Midterm & final exam dates\n• GPA/CGPA calculation\n• Attendance policies\n\n👨‍🏫 **Faculty & Staff:**\n• Faculty profiles & specializations\n• Office hours & contact info\n• HOD information\n\n🏫 **Department Services:**\n• Lab information & timings\n• Library services\n• Scholarship details\n• Fee structure\n• Admission procedures\n\n🎮 **Game Dev Resources:**\n• Game engine recommendations\n• Programming language guidance\n• Online learning resources\n• AI in game development\n• Career pathways\n\n📅 **Events & Activities:**\n• Upcoming workshops\n• Gaming competitions\n• Student societies\n• FYP guidelines\n\n💡 **Just type your question naturally!**\nOr click the quick buttons below to get started quickly."
+      ]
+    }
+  ]
+}

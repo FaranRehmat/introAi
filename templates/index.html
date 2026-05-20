@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGD Help Desk | Air University Islamabad</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body class="landing-page">
+  <div id="particles-container"></div>
+  <nav class="cgd-navbar">
+    <div class="container d-flex align-items-center justify-content-between py-3">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+        <div class="logo-icon"><i class="fas fa-gamepad"></i></div>
+        <div><div class="brand-title">CGD Help Desk</div><div class="brand-sub">Air University Islamabad</div></div>
+      </a>
+      <div class="d-flex gap-3">
+        <a href="/chat" class="btn btn-primary-glow"><i class="fas fa-robot me-2"></i>Open Chatbot</a>
+        <a href="/login" class="btn btn-outline-light"><i class="fas fa-lock me-2"></i>Admin</a>
+      </div>
+    </div>
+  </nav>
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-6 hero-content">
+          <div class="dept-badge"><i class="fas fa-university me-2"></i>Department of Computer Games Development</div>
+          <h1 class="hero-title">AI-Powered<br><span class="gradient-text">Help Desk</span><br>Chatbot</h1>
+          <p class="hero-desc">Your 24/7 intelligent virtual assistant. Ask anything about courses, faculty, exams, labs, admissions — in English or Urdu!</p>
+          <div class="hero-features">
+            <div class="feature-pill"><i class="fas fa-brain me-2"></i>NLP-Powered</div>
+            <div class="feature-pill"><i class="fas fa-language me-2"></i>Urdu + English</div>
+            <div class="feature-pill"><i class="fas fa-bolt me-2"></i>Instant Answers</div>
+          </div>
+          <div class="hero-cta">
+            <a href="/chat" class="btn btn-launch"><i class="fas fa-rocket me-2"></i>Launch Chatbot</a>
+            <a href="#features" class="btn btn-ghost"><i class="fas fa-info-circle me-2"></i>Learn More</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item"><span class="stat-num">25+</span><span class="stat-label">Intent Categories</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat-item"><span class="stat-num">24/7</span><span class="stat-label">Available</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat-item"><span class="stat-num">95%</span><span class="stat-label">Accuracy</span></div>
+          </div>
+        </div>
+        <div class="col-lg-6 hero-visual d-none d-lg-flex justify-content-center">
+          <div class="chat-preview">
+            <div class="preview-header">
+              <div class="preview-avatar"><i class="fas fa-robot"></i></div>
+              <div><div class="preview-name">CGD AI Assistant</div><div class="preview-status"><span class="status-dot"></span>Online</div></div>
+            </div>
+            <div class="preview-messages">
+              <div class="preview-msg bot"><div class="preview-bubble">Assalamualaikum! 👋 Welcome to CGD Help Desk!</div></div>
+              <div class="preview-msg user"><div class="preview-bubble">Mids kab hain?</div></div>
+              <div class="preview-msg bot"><div class="preview-bubble">📝 Mid-term exams: <strong>Nov 11-22, 2024</strong>. Ensure 75% attendance!</div></div>
+              <div class="preview-msg user"><div class="preview-bubble">Tell me about labs</div></div>
+              <div class="preview-msg bot" id="typingPreview"><div class="typing-dots"><span></span><span></span><span></span></div></div>
+            </div>
+            <div class="preview-quick-btns">
+              <button class="qbtn">Exam Info</button>
+              <button class="qbtn">Faculty</button>
+              <button class="qbtn">Labs</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="features" class="features-section">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">What Can I Help With?</h2>
+        <p class="section-sub">Ask in any format — English or Urdu-mixed language!</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 col-sm-6"><div class="feature-card"><div class="fc-icon"><i class="fas fa-chalkboard-teacher"></i></div><h5>Faculty & HOD Info</h5><p>Get details about all faculty members, HOD, and their office timings</p></div></div>
+        <div class="col-md-4 col-sm-6"><div class="feature-card"><div class="fc-icon exam"><i class="fas fa-file-alt"></i></div><h5>Exam Schedules</h5><p>Mid-term and final exam dates, grading policy, attendance requirements</p></div></div>
+        <div class="col-md-4 col-sm-6"><div class="feature-card"><div class="fc-icon lab"><i class="fas fa-desktop"></i></div><h5>Labs & Facilities</h5><p>Unity, Unreal, VR/AR labs with timings and access info</p></div></div>
+        <div class="col-md-4 col-sm-6"><div class="feature-card"><div class="fc-icon admit"><i class="fas fa-graduation-cap"></i></div><h5>Admissions & Fees</h5><p>Admission procedures, fee structure, scholarships, and deadlines</p></div></div>
+        <div class="col-md-4 col-sm-6"><div class="feature-card"><div class="fc-icon rec"><i class="fas fa-lightbulb"></i></div><h5>Smart Recommendations</h5><p>Elective suggestions, game engine guides, FYP ideas, career advice</p></div></div>
+        <div class="col-md-4 col-sm-6"><div class="feature-card"><div class="fc-icon event"><i class="fas fa-calendar-alt"></i></div><h5>Events & Workshops</h5><p>Game jams, competitions, seminars, workshops, and society activities</p></div></div>
+      </div>
+    </div>
+  </section>
+  <div class="announce-bar"><div class="container"><div class="announce-ticker"><span class="ticker-label"><i class="fas fa-bullhorn me-2"></i>LATEST</span><div class="ticker-scroll" id="tickerText">Loading announcements...</div></div></div></div>
+  <footer class="cgd-footer"><div class="container"><div class="row align-items-center"><div class="col-md-6"><div class="footer-brand"><i class="fas fa-gamepad me-2"></i>CGD Help Desk — Air University Islamabad</div><small>Department of Computer Games Development | PAF Complex E-9, Islamabad</small></div><div class="col-md-6 text-md-end mt-3 mt-md-0"><div class="footer-links"><a href="https://au.edu.pk" target="_blank">Air University</a><a href="/chat">Chatbot</a><a href="/login">Admin Panel</a></div><small>📞 +92-51-9262557 | 📧 cgd@au.edu.pk</small></div></div></div></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const c=document.getElementById('particles-container');
+    for(let i=0;i<50;i++){const p=document.createElement('div');p.className='particle';const s=Math.random()*4+1;p.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${s}px;height:${s}px;animation-delay:${Math.random()*8}s;animation-duration:${Math.random()*10+10}s`;c.appendChild(p);}
+    fetch('/api/announcements').then(r=>r.json()).then(data=>{if(data.length>0){document.getElementById('tickerText').textContent=data.map(a=>'📢 '+a.title).join('   •   ');}}).catch(()=>{document.getElementById('tickerText').textContent='📢 Welcome to CGD Help Desk! Ask me anything.';});
+    setTimeout(()=>{const tp=document.getElementById('typingPreview');if(tp)setTimeout(()=>{tp.innerHTML='<div class="preview-bubble">🖥️ CGD has 4 labs: Unity Lab, 3D Modeling Lab, VR/AR Lab & Unreal Engine Lab!</div>';},2000);},1000);
+  </script>
+</body>
+</html>

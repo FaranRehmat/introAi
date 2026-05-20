@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Announcements | CGD Admin</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body class="admin-page">
+<div class="admin-layout">
+  <aside class="admin-sidebar">
+    <div class="admin-sidebar-header"><div class="admin-logo"><i class="fas fa-gamepad"></i><span>CGD Admin</span></div></div>
+    <nav class="admin-nav">
+      <a href="/admin" class="admin-link"><i class="fas fa-tachometer-alt"></i>Dashboard</a>
+      <a href="/admin/announcements" class="admin-link active"><i class="fas fa-bullhorn"></i>Announcements</a>
+      <a href="/admin/faculty" class="admin-link"><i class="fas fa-users"></i>Faculty</a>
+      <a href="/admin/logs" class="admin-link"><i class="fas fa-list"></i>Chat Logs</a>
+      <a href="/chat" class="admin-link"><i class="fas fa-robot"></i>View Chatbot</a>
+      <a href="/logout" class="admin-link logout-link"><i class="fas fa-sign-out-alt"></i>Logout</a>
+    </nav>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-topbar"><h1 class="admin-page-title"><i class="fas fa-bullhorn me-3"></i>Announcements</h1></div>
+    <div class="admin-card mb-4">
+      <div class="admin-card-header"><i class="fas fa-plus-circle me-2"></i>Add New Announcement</div>
+      <div class="admin-card-body">
+        <form method="POST" action="/admin/announcements">
+          <input type="hidden" name="action" value="add">
+          <div class="row g-3">
+            <div class="col-md-8"><label class="form-label text-light">Title</label><input type="text" name="title" class="form-control-custom" placeholder="Announcement title" required></div>
+            <div class="col-md-4"><label class="form-label text-light">Category</label><select name="category" class="form-control-custom"><option value="general">General</option><option value="exam">Exam</option><option value="event">Event</option><option value="scholarship">Scholarship</option><option value="facility">Facility</option></select></div>
+            <div class="col-12"><label class="form-label text-light">Content</label><textarea name="content" class="form-control-custom" rows="3" placeholder="Announcement content..." required></textarea></div>
+            <div class="col-12"><button type="submit" class="btn btn-primary-glow"><i class="fas fa-plus me-2"></i>Add Announcement</button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="admin-card">
+      <div class="admin-card-header"><i class="fas fa-list me-2"></i>Active Announcements ({{ announcements|length }})</div>
+      <div class="admin-card-body p-0">
+        <div class="table-responsive">
+          <table class="admin-table">
+            <thead><tr><th>Title</th><th>Category</th><th>Date</th><th>Action</th></tr></thead>
+            <tbody>
+              {% for ann in announcements %}
+              <tr>
+                <td><strong>{{ ann[1] }}</strong><br><small class="text-muted">{{ ann[2][:80] }}{% if ann[2]|length > 80 %}...{% endif %}</small></td>
+                <td><span class="badge-cat {{ ann[3] }}">{{ ann[3] }}</span></td>
+                <td>{{ ann[4][:10] }}</td>
+                <td><form method="POST" style="display:inline"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="{{ ann[0] }}"><button type="submit" class="btn-del" onclick="return confirm('Delete?')"><i class="fas fa-trash"></i></button></form></td>
+              </tr>
+              {% else %}<tr><td colspan="4" class="text-center text-muted py-3">No announcements yet</td></tr>{% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | CGD Help Desk</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body class="login-page">
+  <div id="particles-container"></div>
+  <div class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <div class="login-logo"><i class="fas fa-gamepad"></i></div>
+        <h2 class="login-title">CGD Help Desk</h2>
+        <p class="login-sub">Air University Islamabad</p>
+      </div>
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, message in messages %}
+            <div class="alert alert-{{ 'danger' if category == 'error' else 'success' }} alert-dismissible fade show" role="alert">
+              <i class="fas fa-{{ 'exclamation-triangle' if category == 'error' else 'check-circle' }} me-2"></i>{{ message }}
+              <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+      <form method="POST" action="/login" class="login-form">
+        <div class="form-group-custom">
+          <label class="form-label-custom"><i class="fas fa-user me-2"></i>Username</label>
+          <input type="text" name="username" class="form-control-custom" placeholder="Enter username" required autocomplete="username">
+        </div>
+        <div class="form-group-custom">
+          <label class="form-label-custom"><i class="fas fa-lock me-2"></i>Password</label>
+          <div class="password-wrap">
+            <input type="password" name="password" id="passwordInput" class="form-control-custom" placeholder="Enter password" required autocomplete="current-password">
+            <button type="button" class="password-eye" id="togglePw"><i class="fas fa-eye"></i></button>
+          </div>
+        </div>
+        <button type="submit" class="btn-login"><i class="fas fa-sign-in-alt me-2"></i>Login</button>
+      </form>
+      <div class="login-hint">
+        <div class="hint-item"><i class="fas fa-shield-alt me-2"></i><strong>Admin:</strong> admin / admin123</div>
+      </div>
+      <div class="login-back">
+        <a href="/"><i class="fas fa-arrow-left me-2"></i>Back to Help Desk</a>
+        &nbsp;|&nbsp;
+        <a href="/chat"><i class="fas fa-robot me-2"></i>Use Chatbot</a>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const c=document.getElementById('particles-container');
+    for(let i=0;i<30;i++){const p=document.createElement('div');p.className='particle';const s=Math.random()*3+1;p.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;width:${s}px;height:${s}px;animation-delay:${Math.random()*8}s;animation-duration:${Math.random()*10+10}s`;c.appendChild(p);}
+    document.getElementById('togglePw').addEventListener('click',function(){const inp=document.getElementById('passwordInput');const icon=this.querySelector('i');inp.type=inp.type==='password'?'text':'password';icon.className=inp.type==='password'?'fas fa-eye':'fas fa-eye-slash';});
+  </script>
+</body>
+</html>

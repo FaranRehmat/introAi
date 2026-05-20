@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGD AI Assistant | Chat</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body class="chat-page" data-theme="dark">
+<div class="chat-layout">
+  <!-- Sidebar -->
+  <aside class="chat-sidebar" id="chatSidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo"><i class="fas fa-gamepad"></i><span>CGD Help Desk</span></div>
+      <button class="sidebar-close d-lg-none" id="closeSidebar"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="sidebar-bot-info">
+      <div class="bot-avatar-large"><i class="fas fa-robot"></i><span class="bot-online-dot"></span></div>
+      <div class="bot-name">CGD AI Assistant</div>
+      <div class="bot-desc">Powered by NLP + Machine Learning</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Quick Topics</div>
+      <a href="#" class="sidebar-link active" data-query="Tell me about CGD department"><i class="fas fa-building"></i>Department Info</a>
+      <a href="#" class="sidebar-link" data-query="Faculty list and information"><i class="fas fa-users"></i>Faculty</a>
+      <a href="#" class="sidebar-link" data-query="When are midterm exams?"><i class="fas fa-file-alt"></i>Exams</a>
+      <a href="#" class="sidebar-link" data-query="Show me the timetable"><i class="fas fa-calendar"></i>Timetable</a>
+      <a href="#" class="sidebar-link" data-query="Lab timings and facilities"><i class="fas fa-desktop"></i>Labs</a>
+      <a href="#" class="sidebar-link" data-query="Admission procedure"><i class="fas fa-graduation-cap"></i>Admissions</a>
+      <a href="#" class="sidebar-link" data-query="Fee structure and deadlines"><i class="fas fa-money-bill"></i>Fees</a>
+      <a href="#" class="sidebar-link" data-query="Scholarship information"><i class="fas fa-trophy"></i>Scholarships</a>
+      <a href="#" class="sidebar-link" data-query="Upcoming events and workshops"><i class="fas fa-star"></i>Events</a>
+      <a href="#" class="sidebar-link" data-query="FYP guidelines and ideas"><i class="fas fa-project-diagram"></i>FYP</a>
+      <a href="#" class="sidebar-link" data-query="Recommend game engines"><i class="fas fa-gamepad"></i>Game Engines</a>
+      <a href="#" class="sidebar-link" data-query="Internship opportunities"><i class="fas fa-briefcase"></i>Internships</a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="/" class="sidebar-home-link"><i class="fas fa-home me-2"></i>Back to Home</a>
+    </div>
+  </aside>
+
+  <!-- Main Chat Area -->
+  <div class="chat-main">
+    <!-- Chat Header -->
+    <header class="chat-header">
+      <button class="sidebar-toggle d-lg-none" id="openSidebar"><i class="fas fa-bars"></i></button>
+      <div class="chat-header-bot">
+        <div class="header-avatar"><i class="fas fa-robot"></i><span class="online-dot"></span></div>
+        <div><div class="header-name">CGD AI Assistant</div><div class="header-status" id="headerStatus">Online • Powered by NLP</div></div>
+      </div>
+      <div class="header-actions">
+        <button class="header-btn" id="themeToggle" title="Toggle Dark/Light Mode"><i class="fas fa-moon" id="themeIcon"></i></button>
+        <button class="header-btn" id="clearChat" title="Clear Chat"><i class="fas fa-trash"></i></button>
+        <a href="/" class="header-btn" title="Home"><i class="fas fa-home"></i></a>
+      </div>
+    </header>
+
+    <!-- Announcement Banner -->
+    <div class="ann-banner" id="annBanner">
+      <i class="fas fa-bullhorn me-2"></i>
+      <span id="annText">Loading...</span>
+      <button class="ann-close" id="closeAnn"><i class="fas fa-times"></i></button>
+    </div>
+
+    <!-- Messages Container -->
+    <div class="messages-container" id="messagesContainer">
+      <!-- Welcome Message -->
+      <div class="msg-row bot" id="welcomeMsg">
+        <div class="msg-avatar"><i class="fas fa-robot"></i></div>
+        <div class="msg-content">
+          <div class="msg-bubble bot-bubble">
+            <div class="msg-text">
+              Assalamualaikum! 👋 <strong>Welcome to CGD Help Desk!</strong><br><br>
+              I'm your AI assistant for the <strong>Department of Computer Games Development</strong> at Air University Islamabad.<br><br>
+              I can help you with:<br>
+              📚 Courses & Timetable &nbsp;|&nbsp; 👩‍🏫 Faculty Info<br>
+              📝 Exam Schedules &nbsp;|&nbsp; 💰 Fee & Scholarships<br>
+              🖥️ Labs &nbsp;|&nbsp; 🎓 Admissions &nbsp;|&nbsp; 💡 FYP Ideas<br><br>
+              Ask me anything in <strong>English or Urdu</strong>! 🇵🇰
+            </div>
+            <div class="msg-time">Just now</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Buttons -->
+    <div class="quick-buttons-bar">
+      <div class="quick-btns-scroll">
+        <button class="quick-btn" data-msg="When are midterm exams?"><i class="fas fa-file-alt me-1"></i>Exam Info</button>
+        <button class="quick-btn" data-msg="Faculty list"><i class="fas fa-users me-1"></i>Faculty</button>
+        <button class="quick-btn" data-msg="Admission procedure"><i class="fas fa-graduation-cap me-1"></i>Admissions</button>
+        <button class="quick-btn" data-msg="Show me the timetable"><i class="fas fa-calendar me-1"></i>Timetable</button>
+        <button class="quick-btn" data-msg="Lab timings and facilities"><i class="fas fa-desktop me-1"></i>Labs</button>
+        <button class="quick-btn" data-msg="Upcoming events and workshops"><i class="fas fa-star me-1"></i>Events</button>
+        <button class="quick-btn" data-msg="Scholarship information"><i class="fas fa-trophy me-1"></i>Scholarships</button>
+        <button class="quick-btn" data-msg="FYP guidelines and project ideas"><i class="fas fa-lightbulb me-1"></i>FYP Ideas</button>
+        <button class="quick-btn" data-msg="Recommend game engines"><i class="fas fa-gamepad me-1"></i>Game Engines</button>
+        <button class="quick-btn" data-msg="GPA and CGPA calculation"><i class="fas fa-chart-bar me-1"></i>GPA/CGPA</button>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="chat-input-area">
+      <div class="input-wrapper">
+        <textarea id="userInput" class="chat-input" placeholder="Ask anything... (English or Urdu)" rows="1" maxlength="500"></textarea>
+        <div class="input-actions">
+          <span class="char-count" id="charCount">0/500</span>
+          <button class="send-btn" id="sendBtn" title="Send">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+      <div class="input-hint"><i class="fas fa-keyboard me-1"></i>Press Enter to send • Shift+Enter for new line</div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<script src="/static/js/chatbot.js"></script>
+</body>
+</html>

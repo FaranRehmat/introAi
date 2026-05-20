@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty | CGD Admin</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body class="admin-page">
+<div class="admin-layout">
+  <aside class="admin-sidebar">
+    <div class="admin-sidebar-header"><div class="admin-logo"><i class="fas fa-gamepad"></i><span>CGD Admin</span></div></div>
+    <nav class="admin-nav">
+      <a href="/admin" class="admin-link"><i class="fas fa-tachometer-alt"></i>Dashboard</a>
+      <a href="/admin/announcements" class="admin-link"><i class="fas fa-bullhorn"></i>Announcements</a>
+      <a href="/admin/faculty" class="admin-link active"><i class="fas fa-users"></i>Faculty</a>
+      <a href="/admin/logs" class="admin-link"><i class="fas fa-list"></i>Chat Logs</a>
+      <a href="/chat" class="admin-link"><i class="fas fa-robot"></i>View Chatbot</a>
+      <a href="/logout" class="admin-link logout-link"><i class="fas fa-sign-out-alt"></i>Logout</a>
+    </nav>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-topbar"><h1 class="admin-page-title"><i class="fas fa-users me-3"></i>Faculty Management</h1></div>
+    <div class="admin-card mb-4">
+      <div class="admin-card-header"><i class="fas fa-plus-circle me-2"></i>Add Faculty Member</div>
+      <div class="admin-card-body">
+        <form method="POST">
+          <input type="hidden" name="action" value="add">
+          <div class="row g-3">
+            <div class="col-md-4"><input type="text" name="name" class="form-control-custom" placeholder="Full Name" required></div>
+            <div class="col-md-4"><input type="text" name="designation" class="form-control-custom" placeholder="Designation" required></div>
+            <div class="col-md-4"><input type="email" name="email" class="form-control-custom" placeholder="Email" required></div>
+            <div class="col-md-3"><input type="text" name="phone" class="form-control-custom" placeholder="Phone / Extension"></div>
+            <div class="col-md-3"><input type="text" name="room" class="form-control-custom" placeholder="Room Number"></div>
+            <div class="col-md-3"><input type="text" name="office_hours" class="form-control-custom" placeholder="Office Hours"></div>
+            <div class="col-md-3"><input type="text" name="specialization" class="form-control-custom" placeholder="Specialization"></div>
+            <div class="col-12"><button type="submit" class="btn btn-primary-glow"><i class="fas fa-plus me-2"></i>Add Faculty</button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="admin-card">
+      <div class="admin-card-header"><i class="fas fa-list me-2"></i>Faculty Members ({{ faculty|length }})</div>
+      <div class="admin-card-body p-0">
+        <div class="table-responsive">
+          <table class="admin-table">
+            <thead><tr><th>Name</th><th>Designation</th><th>Email</th><th>Room</th><th>Office Hours</th><th>Action</th></tr></thead>
+            <tbody>
+              {% for f in faculty %}
+              <tr>
+                <td><strong>{{ f[1] }}</strong>{% if f[8] %}<span class="hod-badge ms-2">HOD</span>{% endif %}</td>
+                <td>{{ f[2] }}</td>
+                <td><small>{{ f[3] }}</small></td>
+                <td>{{ f[5] }}</td>
+                <td><small>{{ f[6] }}</small></td>
+                <td>{% if not f[8] %}<form method="POST" style="display:inline"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="{{ f[0] }}"><button type="submit" class="btn-del" onclick="return confirm('Delete?')"><i class="fas fa-trash"></i></button></form>{% endif %}</td>
+              </tr>
+              {% else %}<tr><td colspan="6" class="text-center text-muted py-3">No faculty records</td></tr>{% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
